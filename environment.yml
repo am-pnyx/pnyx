@@ -1,0 +1,24 @@
+name: teamproj
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+
+  # core scientific stack
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+
+  # pytorch (CPU, works on M1 + Windows)
+  - pytorch
+  - torchvision
+  - torchaudio
+
+  # optional dev tools
+  - ipykernel
+  - jupyterlab
+
+  - pip:
+      - -r requirements.txt
